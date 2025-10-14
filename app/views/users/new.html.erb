@@ -1,0 +1,17 @@
+<%= form_with model: @user, local: true do |f| %>
+  <div>
+    <%= f.label :uid, "ユーザーID" %><br>
+    <%= f.text_field :uid %>
+  </div>
+
+  <div>
+    <%= f.label :pass, "パスワード" %><br>
+    <%= f.password_field :pass %>
+  </div>
+
+  <div>
+    <%= f.submit "登録" %>
+  </div>
+<% end %>
+
+<%= link_to "戻る", users_path %>
